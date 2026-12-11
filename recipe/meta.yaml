@@ -3,7 +3,7 @@
 
 package:
   name: r-cubature
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b0cf51f9179dc6d1efe4c0f548322c26119bee503e78f9a0d89aa465e8f8c257
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
